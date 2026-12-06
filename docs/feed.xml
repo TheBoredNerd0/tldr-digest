@@ -7,6 +7,13 @@
 <description>A daily one-page digest of AI, tech, security, world and Singapore news from 30 sources.</description>
 <language>en</language>
 <item>
+<title>TLDR Digest — Sunday 6 December 2026</title>
+<link>https://theborednerd0.github.io/tldr-digest/06-december-2026.html</link>
+<guid isPermaLink="true">https://theborednerd0.github.io/tldr-digest/06-december-2026.html</guid>
+<pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+<description>&lt;ul&gt;&lt;li&gt;Banks have a dirty little data-sharing secret&lt;/li&gt;&lt;li&gt;Joint statement from OpenAI and Anthropic on recent advances in cryptography&lt;/li&gt;&lt;li&gt;jundot/omlx&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;275 stories.&lt;/p&gt;</description>
+</item>
+<item>
 <title>TLDR Digest — Saturday 5 December 2026</title>
 <link>https://theborednerd0.github.io/tldr-digest/05-december-2026.html</link>
 <guid isPermaLink="true">https://theborednerd0.github.io/tldr-digest/05-december-2026.html</guid>
@@ -208,13 +215,6 @@
 <guid isPermaLink="true">https://theborednerd0.github.io/tldr-digest/06-november-2026.html</guid>
 <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
 <description>&lt;ul&gt;&lt;li&gt;OpenAI launches Images 2.6 with GIFs and image reference&lt;/li&gt;&lt;li&gt;Introducing Pangram Image 1.0&lt;/li&gt;&lt;li&gt;AI agents can now make your phone calls&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;312 stories.&lt;/p&gt;</description>
-</item>
-<item>
-<title>TLDR Digest — Thursday 5 November 2026</title>
-<link>https://theborednerd0.github.io/tldr-digest/05-november-2026.html</link>
-<guid isPermaLink="true">https://theborednerd0.github.io/tldr-digest/05-november-2026.html</guid>
-<pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
-<description>&lt;ul&gt;&lt;li&gt;Siri AI is now open to all developers&lt;/li&gt;&lt;li&gt;Baseten Introduces Grid, Sandboxes, and Serverless Loops&lt;/li&gt;&lt;li&gt;Fireworks Launches Faster AI Inference and Enterprise Tools&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;310 stories.&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
