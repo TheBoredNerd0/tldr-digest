@@ -7,6 +7,13 @@
 <description>A daily one-page digest of AI, tech, security, world and Singapore news from 30 sources.</description>
 <language>en</language>
 <item>
+<title>TLDR Digest — Tuesday 8 December 2026</title>
+<link>https://theborednerd0.github.io/tldr-digest/08-december-2026.html</link>
+<guid isPermaLink="true">https://theborednerd0.github.io/tldr-digest/08-december-2026.html</guid>
+<pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+<description>&lt;ul&gt;&lt;li&gt;OpenAI and Anthropic Joint Statement on Cryptography&lt;/li&gt;&lt;li&gt;Gemini 4 Neon pushes usage to ‘all-time highs,&amp;#39; Sundar Pichai says&lt;/li&gt;&lt;li&gt;Benchmarking the benchmarks&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;284 stories.&lt;/p&gt;</description>
+</item>
+<item>
 <title>TLDR Digest — Monday 7 December 2026</title>
 <link>https://theborednerd0.github.io/tldr-digest/07-december-2026.html</link>
 <guid isPermaLink="true">https://theborednerd0.github.io/tldr-digest/07-december-2026.html</guid>
@@ -208,13 +215,6 @@
 <guid isPermaLink="true">https://theborednerd0.github.io/tldr-digest/08-november-2026.html</guid>
 <pubDate>Sun, 08 Nov 2026 00:00:00 GMT</pubDate>
 <description>&lt;ul&gt;&lt;li&gt;Big Tech sues to save the feed&lt;/li&gt;&lt;li&gt;After the midterms, things are looking rocky for Elon Musk and data centers&lt;/li&gt;&lt;li&gt;vercel-labs/agent-browser&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;331 stories.&lt;/p&gt;</description>
-</item>
-<item>
-<title>TLDR Digest — Saturday 7 November 2026</title>
-<link>https://theborednerd0.github.io/tldr-digest/07-november-2026.html</link>
-<guid isPermaLink="true">https://theborednerd0.github.io/tldr-digest/07-november-2026.html</guid>
-<pubDate>Sat, 07 Nov 2026 00:00:00 GMT</pubDate>
-<description>&lt;ul&gt;&lt;li&gt;GPT-6 Cyber&lt;/li&gt;&lt;li&gt;Gemini Omni 1.2 Flash&lt;/li&gt;&lt;li&gt;An inside look at Anthropic’s AI speedup&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;321 stories.&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
