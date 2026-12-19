@@ -7,6 +7,13 @@
 <description>A daily one-page digest of AI, tech, security, world and Singapore news from 30 sources.</description>
 <language>en</language>
 <item>
+<title>TLDR Digest — Saturday 19 December 2026</title>
+<link>https://theborednerd0.github.io/tldr-digest/19-december-2026.html</link>
+<guid isPermaLink="true">https://theborednerd0.github.io/tldr-digest/19-december-2026.html</guid>
+<pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+<description>&lt;ul&gt;&lt;li&gt;Inkling Interaction&lt;/li&gt;&lt;li&gt;Neon vs Opus: we measured what benchmarks can&amp;#39;t tell you&lt;/li&gt;&lt;li&gt;Claude digs up biology’s hidden secrets&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;405 stories.&lt;/p&gt;</description>
+</item>
+<item>
 <title>TLDR Digest — Friday 18 December 2026</title>
 <link>https://theborednerd0.github.io/tldr-digest/18-december-2026.html</link>
 <guid isPermaLink="true">https://theborednerd0.github.io/tldr-digest/18-december-2026.html</guid>
@@ -208,13 +215,6 @@
 <guid isPermaLink="true">https://theborednerd0.github.io/tldr-digest/18-november-2026.html</guid>
 <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
 <description>&lt;ul&gt;&lt;li&gt;NVIDIA&amp;#39;s Rubin HPC&lt;/li&gt;&lt;li&gt;Tencent Launches Hy4 flash&lt;/li&gt;&lt;li&gt;Claude was trained on protein sequences at scale&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;311 stories.&lt;/p&gt;</description>
-</item>
-<item>
-<title>TLDR Digest — Tuesday 17 November 2026</title>
-<link>https://theborednerd0.github.io/tldr-digest/17-november-2026.html</link>
-<guid isPermaLink="true">https://theborednerd0.github.io/tldr-digest/17-november-2026.html</guid>
-<pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-<description>&lt;ul&gt;&lt;li&gt;Devin Apps&lt;/li&gt;&lt;li&gt;ChatGPT Wallet&lt;/li&gt;&lt;li&gt;Quark: our whole training stack, end to end, for $4,200&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;323 stories.&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
