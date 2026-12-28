@@ -7,6 +7,13 @@
 <description>A daily one-page digest of AI, tech, security, world and Singapore news from 30 sources.</description>
 <language>en</language>
 <item>
+<title>TLDR Digest — Monday 28 December 2026</title>
+<link>https://theborednerd0.github.io/tldr-digest/28-december-2026.html</link>
+<guid isPermaLink="true">https://theborednerd0.github.io/tldr-digest/28-december-2026.html</guid>
+<pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+<description>&lt;ul&gt;&lt;li&gt;Dedicated cryptanalysis safeguards for Gemini&lt;/li&gt;&lt;li&gt;Panniantong/Agent-Reach&lt;/li&gt;&lt;li&gt;Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;404 stories.&lt;/p&gt;</description>
+</item>
+<item>
 <title>TLDR Digest — Sunday 27 December 2026</title>
 <link>https://theborednerd0.github.io/tldr-digest/27-december-2026.html</link>
 <guid isPermaLink="true">https://theborednerd0.github.io/tldr-digest/27-december-2026.html</guid>
@@ -208,13 +215,6 @@
 <guid isPermaLink="true">https://theborednerd0.github.io/tldr-digest/27-november-2026.html</guid>
 <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
 <description>&lt;ul&gt;&lt;li&gt;OpenAI Begins Testing Private Inference&lt;/li&gt;&lt;li&gt;Early outputs: Anthropic is A/B testing Claude Opus 5.6&lt;/li&gt;&lt;li&gt;GPT 6.2 Astra is superhuman in mathematical optimization&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;302 stories.&lt;/p&gt;</description>
-</item>
-<item>
-<title>TLDR Digest — Thursday 26 November 2026</title>
-<link>https://theborednerd0.github.io/tldr-digest/26-november-2026.html</link>
-<guid isPermaLink="true">https://theborednerd0.github.io/tldr-digest/26-november-2026.html</guid>
-<pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-<description>&lt;ul&gt;&lt;li&gt;Cognition&amp;#39;s SWE-2.1&lt;/li&gt;&lt;li&gt;Claude Artifacts Become Mac and Windows Apps&lt;/li&gt;&lt;li&gt;Three xAI founders want AI to predict the future&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;318 stories.&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
